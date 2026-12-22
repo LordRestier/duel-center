@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duel Center: new ways to duel on EDOPro</title>
+<meta name="description" content="Free EDOPro extension for Windows with 9 game modes: 3D boards, a boss raid, towers, a map campaign, online lobbies, skins and an announcer.">
+<meta name="theme-color" content="#08060a">
+<link rel="canonical" href="https://lordrestier.github.io/duel-center/">
+<link rel="alternate" hreflang="en" href="https://lordrestier.github.io/duel-center/">
+<link rel="alternate" hreflang="pt-BR" href="https://lordrestier.github.io/duel-center/pt/">
+<link rel="alternate" hreflang="es" href="https://lordrestier.github.io/duel-center/es/">
+<link rel="alternate" hreflang="x-default" href="https://lordrestier.github.io/duel-center/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Duel Center">
+<meta property="og:title" content="Duel Center: new ways to duel on EDOPro"><meta property="og:description" content="Free EDOPro extension for Windows with 9 game modes: 3D boards, a boss raid, towers, a map campaign, online lobbies, skins and an announcer.">
+<meta property="og:url" content="https://lordrestier.github.io/duel-center/"><meta property="og:image" content="https://lordrestier.github.io/duel-center/img/capa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/icone.png">
+<link rel="preload" as="font" type="font/woff2" href="fontes/orbitron-latin-900-normal.woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>
+(function (d) {
+  try { var g = localStorage.getItem('idioma'); } catch (x) {}
+  if (!g) { var n = (navigator.language || '').slice(0, 2); if (n === 'pt' || n === 'es') { location.replace(n + '/' + location.hash); } }
+  if (Date.now() < Date.parse('2027-01-01T00:00:00-03:00')) d.className = 'antes';
+})(document.documentElement);
+</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Skip to content</a>
+<header class="topo">
+  <a class="marca" href="./"><img src="img/icone.png" width="34" height="34" alt="">Duel Center</a>
+  <nav class="secoes"><a href="#modos">Modes</a><a href="#boss">Boss Duel</a><a href="#online">Online</a><a href="#instalar">Install</a></nav>
+  <nav class="idiomas" aria-label="Language"><a href="./" lang="en" hreflang="en" data-idioma="en" aria-current="page" title="English">EN</a><a href="pt/" lang="pt-BR" hreflang="pt-BR" data-idioma="pt" title="Português">PT</a><a href="es/" lang="es" hreflang="es" data-idioma="es" title="Español">ES</a></nav>
+</header>
+<main id="conteudo">
+
+<section class="abertura">
+  <img src="img/heroi.webp" width="1280" height="704" alt="" fetchpriority="high">
+  <div class="dentro">
+    <h1>Duel <br>Center</h1>
+    <p class="frase">New ways to duel, on top of the EDOPro you already have.</p>
+    <div class="acao "><a class="botao so-depois" href="https://github.com/LordRestier/duel-center/releases/latest/download/Instalar-Duel-Center.exe"><b>Download for Windows</b><small>171 MB, free</small></a><div class="lancamento so-antes"><b>Launches 01/01/2027</b><small data-falta></small></div><a class="ver" href="https://www.youtube.com/watch?v=3yJ4v0W0FwU" data-video="3yJ4v0W0FwU" data-titulo="Watch the trailer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch the trailer</a></div>
+    <p class="nota">Free. For Windows, with EDOPro installed.</p>
+  </div>
+</section>
+
+<section class="modos" id="modos">
+  <div class="titulo"><h2>Nine modes. Pick one tonight.</h2><p>Eight are right here. The ninth gets its own section.</p></div>
+  <div class="palco">
+    <div class="nomes" role="tablist" aria-orientation="vertical" aria-label="Modes"><button type="button" role="tab" id="aba-torre" aria-controls="modo-torre" aria-selected="true" style="--cor:#b48cff">Tower of the Guardians</button><button type="button" role="tab" id="aba-arena" aria-controls="modo-arena" aria-selected="false" tabindex="-1" style="--cor:#ff8a4d">Dimensional Arena</button><button type="button" role="tab" id="aba-reino" aria-controls="modo-reino" aria-selected="false" tabindex="-1" style="--cor:#ffc24d">Kingdom of Duelists</button><button type="button" role="tab" id="aba-labirinto" aria-controls="modo-labirinto" aria-selected="false" tabindex="-1" style="--cor:#3ddcae">Duel Labyrinth</button><button type="button" role="tab" id="aba-tdm" aria-controls="modo-tdm" aria-selected="false" tabindex="-1" style="--cor:#7be07a">True Duel Monsters</button><button type="button" role="tab" id="aba-cross" aria-controls="modo-cross" aria-selected="false" tabindex="-1" style="--cor:#5ab4ff">TCG Cross Duel</button><button type="button" role="tab" id="aba-festa" aria-controls="modo-festa" aria-selected="false" tabindex="-1" style="--cor:#ff7ad1">Rush Party</button><button type="button" role="tab" id="aba-tag" aria-controls="modo-tag" aria-selected="false" tabindex="-1" style="--cor:#4fd8ff">Tag Team</button></div>
+    <div class="quadros">
+      <article id="modo-torre" class="modo ativo" style="--cor:#b48cff">
+        <img src="img/torre.webp" width="1120" height="630" alt="Tower of the Guardians" loading="lazy">
+        <div><h3>Tower of the Guardians</h3><p>Climb six towers floor by floor against the AI. Three are open format and three play the 2005 GOAT format, against 40 real tournament lists.</p><p class="quantos">1 player</p></div>
+      </article>
+      <article id="modo-arena" class="modo" style="--cor:#ff8a4d">
+        <img src="img/arena.webp" width="1120" height="630" alt="Dimensional Arena" loading="lazy">
+        <div><h3>Dimensional Arena</h3><p>Three lives, one fighter after another, in random order. The crowd changes the rules as you go, and every tenth win brings out a Champion.</p><p class="quantos">1 player, with an online ally against the Champion</p></div>
+      </article>
+      <article id="modo-reino" class="modo" style="--cor:#ffc24d">
+        <img src="img/reino.webp" width="1120" height="630" alt="Kingdom of Duelists" loading="lazy">
+        <div><h3>Kingdom of Duelists</h3><p>A map campaign. Travel the island, beat its guardians and gather 10 stars to earn the final at the Castle.</p><p class="quantos">Alone or online, up to 8</p></div>
+      </article>
+      <article id="modo-labirinto" class="modo" style="--cor:#3ddcae">
+        <img src="img/labirinto.webp" width="1120" height="630" alt="Duel Labyrinth" loading="lazy">
+        <div><h3>Duel Labyrinth</h3><p>A regular duel, except the monsters have to walk through an 11 × 13 maze and can only attack whoever is next to them.</p><p class="quantos">2 players, same PC or online</p></div>
+      </article>
+      <article id="modo-tdm" class="modo" style="--cor:#7be07a">
+        <img src="img/tdm.webp" width="1120" height="630" alt="True Duel Monsters" loading="lazy">
+        <div><h3>True Duel Monsters</h3><p>A 7 × 7 board where every space is a terrain. Stand on the right one and your monster gets the Field Spell all to itself.</p><p class="quantos">1 or 2 players, against the AI or online</p></div>
+      </article>
+      <article id="modo-cross" class="modo" style="--cor:#5ab4ff">
+        <img src="img/cross.webp" width="1120" height="630" alt="TCG Cross Duel" loading="lazy">
+        <div><h3>TCG Cross Duel</h3><p>Four duelists in a cross. Monsters march down the lanes one space per turn, clash when they meet and attack when they arrive.</p><p class="quantos">2 to 4 players, online or against the computer</p></div>
+      </article>
+      <article id="modo-festa" class="modo" style="--cor:#ff7ad1">
+        <img src="img/festa.webp" width="1120" height="630" alt="Rush Party" loading="lazy">
+        <div><h3>Rush Party</h3><p>Everyone around the same table with Normal Monsters, all drawing from one shared Spell Deck in the middle.</p><p class="quantos">2 to 4 players, online or against the computer</p></div>
+      </article>
+      <article id="modo-tag" class="modo" style="--cor:#4fd8ff">
+        <img src="img/tag.webp" width="1120" height="630" alt="Tag Team" loading="lazy">
+        <div><h3>Tag Team</h3><p>Two against two on one shared field. Each team splits its zones, its Graveyard and 16,000 LP.</p><p class="quantos">4 players</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="boss" id="boss">
+  <div class="chefe"><img src="img/boss.webp" width="1600" height="900" alt="Dimensional Sentinel M-01" loading="lazy">
+    <div class="dentro"><p class="placa">BOSS Duel</p><h2>Dimensional Sentinel M-01</h2><p>The first boss. It fights from a giant screen, and every attack you land hits that screen. Push it too far and it goes into Overload.</p><a class="ver" href="https://www.youtube.com/watch?v=tBKuTYdpbxg" data-video="tBKuTYdpbxg" data-titulo="Watch the teaser"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch the teaser</a></div>
+  </div>
+  <div class="lutas"><figure><img src="img/boss-1.webp" width="960" height="540" alt="1 vs 1" loading="lazy"><figcaption><b>1 vs 1</b> You alone against 16,000 LP.</figcaption></figure><figure><img src="img/boss-3.webp" width="960" height="540" alt="Duo or trio" loading="lazy"><figcaption><b>Duo or trio</b> Two or three friends online, sharing the same fight.</figcaption></figure><figure><img src="img/boss-raide.webp" width="960" height="540" alt="Raid" loading="lazy"><figcaption><b>Raid</b> 4 to 8 duelists in one labyrinth, against 100,000 LP.</figcaption></figure></div>
+</section>
+
+<section class="online" id="online">
+  <div class="titulo"><h2>Playing with friends takes three clicks</h2><p>Choose the game, tick who you are inviting, create the lobby. No Radmin, no Hamachi, no ports to open.</p></div>
+  <div class="tela"><img src="img/online-en.webp" width="1300" height="892" alt="Duel Center online screen, with the list of games, friends to invite and open lobbies" loading="lazy"></div>
+  <dl><div><dt>Find friends by nickname</dt><dd>Search for the nickname they use in Duel Center and send a request.</dd></div><div><dt>No friends online?</dt><dd>“Play with anyone” puts you in an open lobby, or opens one for you.</dd></div><div><dt>You decide who sees you</dt><dd>You only show up in the search if you turn it on.</dd></div></dl>
+</section>
+
+<section class="extras">
+  <div class="titulo"><h2>Make it yours</h2><p>21 skins with their own background, card sleeves and field. Fifteen of them are prizes: beat the mode and the skin is yours.</p></div>
+  <ul class="skins"><li><img src="img/skin-torre-definitiva.webp" width="760" height="298" alt="" loading="lazy"><span>Above the Clouds</span></li><li><img src="img/skin-boss.webp" width="760" height="298" alt="" loading="lazy"><span>BOSS Lair</span></li><li><img src="img/skin-arena.webp" width="760" height="298" alt="" loading="lazy"><span>Sand of the Coliseum</span></li><li><img src="img/skin-goat-foras-da-lei.webp" width="760" height="298" alt="" loading="lazy"><span>Outlaw</span></li><li><img src="img/skin-tdm.webp" width="760" height="298" alt="" loading="lazy"><span>Seven Terrains</span></li><li><img src="img/skin-cosmos.webp" width="760" height="298" alt="" loading="lazy"><span>Cosmos</span></li></ul>
+  <div class="cartao"><img src="img/cartao-en.webp" width="920" height="778" alt="Example of a Duelist card" loading="lazy">
+    <dl><div><dt>215 achievements</dt><dd>They raise your title, from rookie to the top, and unlock crests for your card.</dd></div><div><dt>An announcer</dt><dd>It calls critical hits, massive damage and first blood, live, during your EDOPro duels.</dd></div><div><dt>Duelist card</dt><dd>Your crest, your story, your signature Deck and your rival, for friends to see.</dd></div></dl></div>
+</section>
+
+<section class="instalar" id="instalar">
+  <div><h2>How to install</h2>
+  <ol><li><h3>Install EDOPro</h3><p>If you already play on it, skip this one.</p><a href="https://projectignis.github.io/download.html">Get EDOPro</a></li><li><h3>Run the Duel Center installer</h3><p>Windows may warn you, because the installer has no paid signature. Click “More info”, then “Run anyway”.</p></li><li><h3>Open it and pick a mode</h3><p>It finds EDOPro on its own. New versions arrive by themselves.</p></li></ol></div>
+  <div class="duvidas"><h2>Before you ask</h2><details><summary>Is it really free?</summary><p>Yes, all of it. There is nothing for sale inside.</p></details><details><summary>What does it change in my EDOPro?</summary><p>It swaps the AI folder (WindBot) for its own version and keeps the original in WindBot/backup-original. It also adds skins and the rule cards of the modes. Your skin and sounds only change if you ask.</p></details><details><summary>Do my friends need it too?</summary><p>Yes. Everyone in the lobby needs Duel Center installed.</p></details><details><summary>Does it work on phones, Mac or Linux?</summary><p>No, only on Windows.</p></details><details><summary>Is it official?</summary><p>No. It is a fan project, with no ties to Konami or Project Ignis.</p></details></div>
+</section>
+
+<section class="fim">
+  <img src="img/portal.webp" width="1280" height="704" alt="" loading="lazy">
+  <div class="dentro"><h2><span class="so-depois">The rift is open.</span><span class="so-antes">The rift opens on 01/01/2027.</span></h2>
+  <div class="acao "><a class="botao so-depois" href="https://github.com/LordRestier/duel-center/releases/latest/download/Instalar-Duel-Center.exe"><b>Download for Windows</b><small>171 MB, free</small></a><div class="lancamento so-antes"><b>Launches 01/01/2027</b><small data-falta></small></div><a class="ver" href="https://www.youtube.com/@graolorderestier">Follow on YouTube</a></div></div>
+</section>
+</main>
+<footer>
+  <p><b>Created by Lorde Restier.</b> <a href="https://www.youtube.com/@graolorderestier">YouTube</a> · <a href="https://github.com/LordRestier/duel-center">GitHub</a></p>
+  <p>Free, unofficial fan project, not affiliated with or endorsed by Konami or Project Ignis. Yu-Gi-Oh! and related names belong to their respective owners.</p>
+  <p>The AI is a modified WindBot Ignite, under the AGPL-3.0 license. The source code comes with every version: <a href="https://github.com/LordRestier/duel-center/releases/latest">versions and source code</a>.</p>
+</footer>
+<dialog id="cinema" aria-label="Watch the trailer"><form method="dialog"><button aria-label="×">×</button></form><div></div></dialog>
+<script>window.FALTA = ["1 day to go","{n} days to go"]; window.LANCAMENTO = "2027-01-01T00:00:00-03:00";</script>
+<script src="site.js"></script>
+</body>
+</html>
