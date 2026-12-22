@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="antes">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,7 +21,7 @@
 <script>
 (function (d) {
   try { var g = localStorage.getItem('idioma'); } catch (x) {}
-  if (Date.now() < Date.parse('2027-01-01T00:00:00-03:00')) d.className = 'antes';
+  if (Date.now() >= Date.parse('2027-01-01T00:00:00-03:00')) d.className = '';
 })(document.documentElement);
 </script>
 </head>
@@ -39,7 +39,7 @@
   <div class="dentro">
     <h1>Duel <br>Center</h1>
     <p class="frase">Nuevas formas de duelo, sobre el EDOPro que ya tienes.</p>
-    <div class="acao "><a class="botao so-depois" href="https://github.com/LordRestier/duel-center/releases/latest/download/Instalar-Duel-Center.exe"><b>Descargar para Windows</b><small>171 MB, gratis</small></a><div class="lancamento so-antes"><b>Lanzamiento 01/01/2027</b><small data-falta></small></div><a class="ver" href="https://www.youtube.com/watch?v=3yJ4v0W0FwU" data-video="3yJ4v0W0FwU" data-titulo="Ver el tráiler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver el tráiler</a></div>
+    <div class="acao "><a class="botao so-depois" data-link="baixar"><b>Descargar para Windows</b><small>171 MB, gratis</small></a><div class="lancamento so-antes"><b>Lanzamiento 01/01/2027</b><small data-falta></small></div><a class="ver" href="https://www.youtube.com/watch?v=3yJ4v0W0FwU" data-video="3yJ4v0W0FwU" data-titulo="Ver el tráiler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver el tráiler</a></div>
     <p class="nota">Gratis. Para Windows, con EDOPro instalado.</p>
   </div>
 </section>
@@ -114,13 +114,13 @@
 <section class="fim">
   <img src="../img/portal.webp" width="1280" height="704" alt="" loading="lazy">
   <div class="dentro"><h2><span class="so-depois">La grieta está abierta.</span><span class="so-antes">La grieta se abre el 01/01/2027.</span></h2>
-  <div class="acao "><a class="botao so-depois" href="https://github.com/LordRestier/duel-center/releases/latest/download/Instalar-Duel-Center.exe"><b>Descargar para Windows</b><small>171 MB, gratis</small></a><div class="lancamento so-antes"><b>Lanzamiento 01/01/2027</b><small data-falta></small></div><a class="ver" href="https://www.youtube.com/@graolorderestier">Seguir en YouTube</a></div></div>
+  <div class="acao "><a class="botao so-depois" data-link="baixar"><b>Descargar para Windows</b><small>171 MB, gratis</small></a><div class="lancamento so-antes"><b>Lanzamiento 01/01/2027</b><small data-falta></small></div><a class="ver" href="https://www.youtube.com/@graolorderestier">Seguir en YouTube</a></div></div>
 </section>
 </main>
 <footer>
-  <p><b>Creado por Lorde Restier.</b> <a href="https://www.youtube.com/@graolorderestier">YouTube</a> · <a href="https://github.com/LordRestier/duel-center">GitHub</a></p>
+  <p><b>Creado por Lorde Restier.</b> <a href="https://www.youtube.com/@graolorderestier">YouTube</a><span class="so-depois"> · <a data-link="repo">GitHub</a></span></p>
   <p>Proyecto de fans, gratuito y no oficial, sin relación con Konami ni con Project Ignis. Yu-Gi-Oh! y los nombres relacionados pertenecen a sus dueños.</p>
-  <p>La IA es WindBot Ignite modificado, con licencia AGPL-3.0. El código fuente acompaña a cada versión: <a href="https://github.com/LordRestier/duel-center/releases/latest">versiones y código fuente</a>.</p>
+  <p class="so-depois">La IA es WindBot Ignite modificado, con licencia AGPL-3.0. El código fuente acompaña a cada versión: <a data-link="versoes">versiones y código fuente</a>.</p>
 </footer>
 <dialog id="cinema" aria-label="Ver el tráiler"><form method="dialog"><button aria-label="×">×</button></form><div></div></dialog>
 <script>window.FALTA = ["Falta 1 día","Faltan {n} días"]; window.LANCAMENTO = "2027-01-01T00:00:00-03:00";</script>

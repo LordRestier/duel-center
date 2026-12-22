@@ -8,13 +8,13 @@ const tam = JSON.parse(fs.readFileSync(path.join(aqui, 'tamanhos.json'), 'utf8')
 function pagina(id) {
   const t = T[id]; const r = t.pasta ? '../' : '';
   const img = (n, alt, extra = 'loading="lazy"') => `<img src="${r}img/${n}.webp" width="${tam[n][0]}" height="${tam[n][1]}" alt="${e(alt)}" ${extra}>`;
-  const baixar = (cls = '') => `<div class="acao ${cls}"><a class="botao so-depois" href="${LINKS.baixar}"><b>${e(t.baixar)}</b><small>${e(t.tamanho)}</small></a>`
+  const baixar = (cls = '') => `<div class="acao ${cls}"><a class="botao so-depois" data-link="baixar"><b>${e(t.baixar)}</b><small>${e(t.tamanho)}</small></a>`
     + `<div class="lancamento so-antes"><b>${e(t.data)}</b><small data-falta></small></div>`;
   const video = (qual, texto) => `<a class="ver" href="https://www.youtube.com/watch?v=${VIDEOS[qual]}" data-video="${VIDEOS[qual]}" data-titulo="${e(texto)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>${e(texto)}</a>`;
   const idiomas = Object.entries(T).map(([k, o]) => `<a href="${r}${o.pasta || './'}" lang="${o.lang}" hreflang="${o.lang}" data-idioma="${k}"${k === id ? ' aria-current="page"' : ''} title="${o.nome}">${k.toUpperCase()}</a>`).join('');
   const url = LINKS.site + t.pasta;
   return `<!doctype html>
-<html lang="${t.lang}">
+<html lang="${t.lang}" class="antes">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -34,7 +34,7 @@ ${Object.values(T).map((o) => `<link rel="alternate" hreflang="${o.lang}" href="
 <script>
 (function (d) {
   try { var g = localStorage.getItem('idioma'); } catch (x) {}
-${id === 'en' ? "  if (!g) { var n = (navigator.language || '').slice(0, 2); if (n === 'pt' || n === 'es') { location.replace(n + '/' + location.hash); } }\n" : ''}  if (Date.now() < Date.parse('${LANCAMENTO}')) d.className = 'antes';
+${id === 'en' ? "  if (!g) { var n = (navigator.language || '').slice(0, 2); if (n === 'pt' || n === 'es') { location.replace(n + '/' + location.hash); } }\n" : ''}  if (Date.now() >= Date.parse('${LANCAMENTO}')) d.className = '';
 })(document.documentElement);
 </script>
 </head>
@@ -103,9 +103,9 @@ ${id === 'en' ? "  if (!g) { var n = (navigator.language || '').slice(0, 2); if 
 </section>
 </main>
 <footer>
-  <p><b>${e(t.rodape)}</b> <a href="${LINKS.canal}">YouTube</a> · <a href="${LINKS.repo}">GitHub</a></p>
+  <p><b>${e(t.rodape)}</b> <a href="${LINKS.canal}">YouTube</a><span class="so-depois"> · <a data-link="repo">GitHub</a></span></p>
   <p>${e(t.aviso)}</p>
-  <p>${e(t.ia)} <a href="${LINKS.versoes}">${e(t.fonte)}</a>.</p>
+  <p class="so-depois">${e(t.ia)} <a data-link="versoes">${e(t.fonte)}</a>.</p>
 </footer>
 <dialog id="cinema" aria-label="${e(t.trailer)}"><form method="dialog"><button aria-label="×">×</button></form><div></div></dialog>
 <script>window.FALTA = ${JSON.stringify(t.falta)}; window.LANCAMENTO = ${JSON.stringify(LANCAMENTO)};</script>
@@ -115,5 +115,5 @@ ${id === 'en' ? "  if (!g) { var n = (navigator.language || '').slice(0, 2); if 
 `;
 }
 for (const id of Object.keys(T)) { const d = path.join(docs, T[id].pasta); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), pagina(id)); }
-fs.copyFileSync(path.join(aqui, 'site.css'), path.join(docs, 'site.css')); fs.copyFileSync(path.join(aqui, 'site.js'), path.join(docs, 'site.js')); fs.writeFileSync(path.join(docs, '.nojekyll'), '');
+fs.copyFileSync(path.join(aqui, 'site.css'), path.join(docs, 'site.css')); fs.writeFileSync(path.join(docs, 'site.js'), fs.readFileSync(path.join(aqui, 'site.js'), 'utf8').replace('__LINKS__', JSON.stringify({ baixar: LINKS.baixar, repo: LINKS.repo, versoes: LINKS.versoes }))); fs.writeFileSync(path.join(docs, '.nojekyll'), '');
 console.log('site montado em docs/');

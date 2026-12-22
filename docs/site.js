@@ -1,11 +1,12 @@
 (function () {
   var $ = function (s, p) { return Array.prototype.slice.call((p || document).querySelectorAll(s)); };
 
-  // contagem até o lançamento (some sozinha quando chega a hora)
+  // contagem até o lançamento: só quando chega a hora os links de baixar entram na página
+  var LINKS = {"baixar":"https://github.com/LordRestier/duel-center/releases/latest/download/Instalar-Duel-Center.exe","repo":"https://github.com/LordRestier/duel-center","versoes":"https://github.com/LordRestier/duel-center/releases/latest"};
   var fim = Date.parse(window.LANCAMENTO);
   function contar() {
     var resta = fim - Date.now();
-    if (resta <= 0) { document.documentElement.classList.remove('antes'); return; }
+    if (resta <= 0) { document.documentElement.classList.remove('antes'); $('[data-link]').forEach(function (a) { a.href = LINKS[a.dataset.link]; }); return; }
     var dias = Math.ceil(resta / 864e5);
     var t = dias === 1 ? window.FALTA[0] : window.FALTA[1].replace('{n}', dias);
     $('[data-falta]').forEach(function (x) { x.textContent = t; });
