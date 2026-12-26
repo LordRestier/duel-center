@@ -99,7 +99,7 @@ ${id === 'en' ? "  if (!g) { var n = (navigator.language || '').slice(0, 2); if 
 <section class="medidor" id="medidor">
   <div><h2>${e(t.medidorTitulo)}</h2><p>${e(t.medidorTexto)}</p>
   <dl>${t.medidor.map(([a, b]) => `<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('')}</dl>
-  <a class="botao so-depois" data-link="medidor"><b>${e(t.medidorBaixar)}</b><small>${e(t.medidorTamanho)}</small></a><p class="chega so-antes">${e(t.medidorAntes)}</p></div>
+  <a class="ver" href="${LINKS.medidor}${t.medidorPasta}">${e(t.medidorBotao)}</a></div>
   <div class="tela">${img('medidor', t.medidorAlt)}</div>
 </section>
 
@@ -122,5 +122,5 @@ ${id === 'en' ? "  if (!g) { var n = (navigator.language || '').slice(0, 2); if 
 `;
 }
 for (const id of Object.keys(T)) { const d = path.join(docs, T[id].pasta); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), pagina(id)); }
-fs.copyFileSync(path.join(aqui, 'site.css'), path.join(docs, 'site.css')); fs.writeFileSync(path.join(docs, 'site.js'), fs.readFileSync(path.join(aqui, 'site.js'), 'utf8').replace('__LINKS__', JSON.stringify({ baixar: LINKS.baixar, repo: LINKS.repo, versoes: LINKS.versoes, medidor: LINKS.medidor }))); fs.writeFileSync(path.join(docs, '.nojekyll'), '');
+fs.copyFileSync(path.join(aqui, 'site.css'), path.join(docs, 'site.css')); fs.writeFileSync(path.join(docs, 'site.js'), fs.readFileSync(path.join(aqui, 'site.js'), 'utf8').replace('__LINKS__', JSON.stringify({ baixar: LINKS.baixar, repo: LINKS.repo, versoes: LINKS.versoes }))); fs.writeFileSync(path.join(docs, '.nojekyll'), '');
 console.log('site montado em docs/');

@@ -2,7 +2,7 @@
   var $ = function (s, p) { return Array.prototype.slice.call((p || document).querySelectorAll(s)); };
 
   // contagem até o lançamento: só quando chega a hora os links de baixar entram na página
-  var LINKS = {"baixar":"https://github.com/LordRestier/duel-center/releases/latest/download/Instalar-Duel-Center.exe","repo":"https://github.com/LordRestier/duel-center","versoes":"https://github.com/LordRestier/duel-center/releases/latest","medidor":"https://github.com/LordRestier/ultimate-lifepoint-calculator/releases/latest/download/Instalar-Ultimate-Lifepoint-Calculator.exe"};
+  var LINKS = {"baixar":"https://github.com/LordRestier/duel-center/releases/latest/download/Instalar-Duel-Center.exe","repo":"https://github.com/LordRestier/duel-center","versoes":"https://github.com/LordRestier/duel-center/releases/latest"};
   var fim = Date.parse(window.LANCAMENTO);
   function contar() {
     var resta = fim - Date.now();
