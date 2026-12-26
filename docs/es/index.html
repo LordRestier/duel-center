@@ -29,7 +29,7 @@
 <a class="pular" href="#conteudo">Saltar al contenido</a>
 <header class="topo">
   <a class="marca" href="./"><img src="../img/icone.png" width="34" height="34" alt="">Duel Center</a>
-  <nav class="secoes"><a href="#modos">Modos</a><a href="#boss">BOSS Duel</a><a href="#online">Online</a><a href="#instalar">Instalar</a></nav>
+  <nav class="secoes"><a href="#modos">Modos</a><a href="#boss">BOSS Duel</a><a href="#online">Online</a><a href="#instalar">Instalar</a><a href="#medidor">Calculadora de LP</a></nav>
   <nav class="idiomas" aria-label="Idioma"><a href=".././" lang="en" hreflang="en" data-idioma="en" title="English">EN</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR" data-idioma="pt" title="Português">PT</a><a href="../es/" lang="es" hreflang="es" data-idioma="es" aria-current="page" title="Español">ES</a></nav>
 </header>
 <main id="conteudo">
@@ -47,7 +47,7 @@
 <section class="modos" id="modos">
   <div class="titulo"><h2>Nueve modos. Elige el de hoy.</h2><p>Ocho están aquí. El noveno tiene su propia sección.</p></div>
   <div class="palco">
-    <div class="nomes" role="tablist" aria-orientation="vertical" aria-label="Modos"><button type="button" role="tab" id="aba-torre" aria-controls="modo-torre" aria-selected="true" style="--cor:#b48cff">Torre de los Guardianes</button><button type="button" role="tab" id="aba-arena" aria-controls="modo-arena" aria-selected="false" tabindex="-1" style="--cor:#ff8a4d">Arena Dimensional</button><button type="button" role="tab" id="aba-reino" aria-controls="modo-reino" aria-selected="false" tabindex="-1" style="--cor:#ffc24d">Reino de los Duelistas</button><button type="button" role="tab" id="aba-labirinto" aria-controls="modo-labirinto" aria-selected="false" tabindex="-1" style="--cor:#3ddcae">Laberinto de Duelo</button><button type="button" role="tab" id="aba-tdm" aria-controls="modo-tdm" aria-selected="false" tabindex="-1" style="--cor:#7be07a">True Duel Monsters</button><button type="button" role="tab" id="aba-cross" aria-controls="modo-cross" aria-selected="false" tabindex="-1" style="--cor:#5ab4ff">TCG Cross Duel</button><button type="button" role="tab" id="aba-festa" aria-controls="modo-festa" aria-selected="false" tabindex="-1" style="--cor:#ff7ad1">Fiesta Rush</button><button type="button" role="tab" id="aba-tag" aria-controls="modo-tag" aria-selected="false" tabindex="-1" style="--cor:#4fd8ff">Tag Team</button></div>
+    <div class="nomes" role="tablist" aria-orientation="vertical" aria-label="Modos"><button type="button" role="tab" id="aba-torre" aria-controls="modo-torre" aria-selected="true" style="--cor:#b48cff">Torre de los Guardianes</button><button type="button" role="tab" id="aba-arena" aria-controls="modo-arena" aria-selected="false" tabindex="-1" style="--cor:#ff8a4d">Arena Dimensional</button><button type="button" role="tab" id="aba-reino" aria-controls="modo-reino" aria-selected="false" tabindex="-1" style="--cor:#ffc24d">Reino de los Duelistas</button><button type="button" role="tab" id="aba-labirinto" aria-controls="modo-labirinto" aria-selected="false" tabindex="-1" style="--cor:#3ddcae">Laberinto de Duelo</button><button type="button" role="tab" id="aba-tdm" aria-controls="modo-tdm" aria-selected="false" tabindex="-1" style="--cor:#7be07a">True Duel Monsters</button><button type="button" role="tab" id="aba-cross" aria-controls="modo-cross" aria-selected="false" tabindex="-1" style="--cor:#5ab4ff">TCG Cross Duel</button><button type="button" role="tab" id="aba-festa" aria-controls="modo-festa" aria-selected="false" tabindex="-1" style="--cor:#ff7ad1">Fiesta Rush</button><button type="button" role="tab" id="aba-tag" aria-controls="modo-tag" aria-selected="false" tabindex="-1" style="--cor:#4fd8ff">Tag Team Doble Campo</button></div>
     <div class="quadros">
       <article id="modo-torre" class="modo ativo" style="--cor:#b48cff">
         <img src="../img/torre.webp" width="1120" height="630" alt="Torre de los Guardianes" loading="lazy">
@@ -78,8 +78,8 @@
         <div><h3>Fiesta Rush</h3><p>Todos en la misma mesa, con Monstruos Normales y un Deck de Magias en el centro que es de todos.</p><p class="quantos">2 a 4 jugadores, online o contra el ordenador</p></div>
       </article>
       <article id="modo-tag" class="modo" style="--cor:#4fd8ff">
-        <img src="../img/tag.webp" width="1120" height="630" alt="Tag Team" loading="lazy">
-        <div><h3>Tag Team</h3><p>Dos contra dos en el mismo campo. Cada equipo comparte las zonas, el Cementerio y 16.000 LP.</p><p class="quantos">4 jugadores</p></div>
+        <img src="../img/tag.webp" width="1120" height="630" alt="Tag Team Doble Campo" loading="lazy">
+        <div><h3>Tag Team Doble Campo</h3><p>Cuatro duelistas, cuatro campos completos. Tus trampas pueden proteger a tu compañero y, si cae, le donas una curación para que vuelva.</p><p class="quantos">1 a 4 jugadores, online o contra la IA</p></div>
       </article>
     </div>
   </div>
@@ -102,13 +102,20 @@
   <div class="titulo"><h2>Hazlo tuyo</h2><p>21 skins, cada una con su fondo, sus reversos de carta y su campo. Quince son premios: vences el modo y la skin es tuya.</p></div>
   <ul class="skins"><li><img src="../img/skin-torre-definitiva.webp" width="760" height="298" alt="" loading="lazy"><span>Sobre las Nubes</span></li><li><img src="../img/skin-boss.webp" width="760" height="298" alt="" loading="lazy"><span>Guarida del BOSS</span></li><li><img src="../img/skin-arena.webp" width="760" height="298" alt="" loading="lazy"><span>Arena del Coliseo</span></li><li><img src="../img/skin-goat-foras-da-lei.webp" width="760" height="298" alt="" loading="lazy"><span>Fuera de la Ley</span></li><li><img src="../img/skin-tdm.webp" width="760" height="298" alt="" loading="lazy"><span>Siete Terrenos</span></li><li><img src="../img/skin-cosmos.webp" width="760" height="298" alt="" loading="lazy"><span>Cosmos</span></li></ul>
   <div class="cartao"><img src="../img/cartao-es.webp" width="920" height="778" alt="Ejemplo de tarjeta de duelista" loading="lazy">
-    <dl><div><dt>215 logros</dt><dd>Suben tu título y desbloquean emblemas para tu tarjeta.</dd></div><div><dt>Un narrador</dt><dd>Anuncia golpe crítico, daño masivo y primera sangre, en vivo, en tus duelos de EDOPro.</dd></div><div><dt>Tarjeta de duelista</dt><dd>Tu emblema, tu historia, tu Deck favorito y tu rival, para que tus amigos los vean.</dd></div></dl></div>
+    <dl><div><dt>221 logros</dt><dd>Suben tu título y desbloquean emblemas para tu tarjeta.</dd></div><div><dt>Un narrador</dt><dd>Anuncia golpe crítico, daño masivo y primera sangre, en vivo, en tus duelos de EDOPro.</dd></div><div><dt>Tarjeta de duelista</dt><dd>Tu emblema, tu historia, tu Deck favorito y tu rival, para que tus amigos los vean.</dd></div></dl></div>
 </section>
 
 <section class="instalar" id="instalar">
   <div><h2>Cómo instalar</h2>
   <ol><li><h3>Instala EDOPro</h3><p>Si ya juegas en él, sáltate este paso.</p><a href="https://projectignis.github.io/download.html">Descargar EDOPro</a></li><li><h3>Abre el instalador de Duel Center</h3><p>Windows puede avisarte, porque el instalador no tiene firma de pago. Haz clic en “Más información” y luego en “Ejecutar de todas formas”.</p></li><li><h3>Ábrelo y elige un modo</h3><p>Encuentra EDOPro por su cuenta. Las versiones nuevas llegan solas.</p></li></ol></div>
   <div class="duvidas"><h2>Antes de que preguntes</h2><details><summary>¿De verdad es gratis?</summary><p>Sí, todo. No hay nada a la venta dentro.</p></details><details><summary>¿Qué cambia en mi EDOPro?</summary><p>Cambia la carpeta de la IA (WindBot) por su versión y guarda la original en WindBot/backup-original. También añade skins y las cartas de regla de los modos. Tu skin y tus sonidos solo cambian si lo pides.</p></details><details><summary>¿Mis amigos también lo necesitan?</summary><p>Sí. Todos los del lobby necesitan Duel Center instalado.</p></details><details><summary>¿Funciona en móvil, Mac o Linux?</summary><p>No, solo en Windows.</p></details><details><summary>¿Es oficial?</summary><p>No. Es un proyecto de fans, sin relación con Konami ni con Project Ignis.</p></details></div>
+</section>
+
+<section class="medidor" id="medidor">
+  <div><h2>¿Vas a jugar con cartas de verdad?</h2><p>Ultimate Lifepoint Calculator lleva los puntos de vida de hasta seis duelistas en una sola pantalla. Es un programa aparte y no necesita EDOPro.</p>
+  <dl><div><dt>Escribe y pulsa Enter</dt><dd>Daño, curación, mitad de los LP, deshacer y el historial de todo el duelo.</dd></div><div><dt>Lo que pide la partida</dt><dd>Cronómetro, moneda, dado y al mejor de 1, 3 o 5.</dd></div></dl>
+  <a class="botao so-depois" data-link="medidor"><b>Descargar la calculadora</b><small>115 MB, gratis. Menús en portugués</small></a><p class="chega so-antes">Llega junto con Duel Center, el 01/01/2027.</p></div>
+  <div class="tela"><img src="../img/medidor.webp" width="1300" height="788" alt="Ultimate Lifepoint Calculator con cuatro duelistas, uno de ellos con 900 puntos de vida" loading="lazy"></div>
 </section>
 
 <section class="fim">
