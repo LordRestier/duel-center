@@ -10,8 +10,8 @@ export const LINKS = {
   windbot: 'https://github.com/ProjectIgnis/windbot',
 };
 export const VIDEOS = { trailer: '3yJ4v0W0FwU', teaser: 'tBKuTYdpbxg' };
-// Até esta hora o site mostra "Lançamento 01/01/2027"; depois, o botão de baixar aparece sozinho.
-export const LANCAMENTO = '2027-01-01T00:00:00-03:00';
+// Até esta hora o site mostra "Lançamento 31/12/2026"; depois, o botão de baixar aparece sozinho.
+export const LANCAMENTO = '2026-12-31T12:00:00-03:00';
 
 // ordem e cor dos modos (as cores são as do programa)
 export const MODOS = [['torre', '#b48cff'], ['arena', '#ff8a4d'], ['reino', '#ffc24d'], ['labirinto', '#3ddcae'], ['tdm', '#7be07a'], ['cross', '#5ab4ff'], ['festa', '#ff7ad1'], ['tag', '#4fd8ff']];
@@ -24,8 +24,8 @@ export const T = {
     pular: 'Skip to content', idiomas: 'Language',
     menu: { modos: 'Modes', boss: 'Boss Duel', online: 'Online', instalar: 'Install', medidor: 'LP Calculator' },
     frase: 'New ways to duel, on top of the EDOPro you already have.',
-    baixar: 'Download for Windows', tamanho: '171 MB, free',
-    data: 'Launches 01/01/2027', falta: ['1 day to go', '{n} days to go'], canal: 'Follow on YouTube',
+    baixar: 'Download for Windows', tamanho: '199 MB, free',
+    data: 'Launches December 31, 2026', falta: ['1 day to go', '{n} days to go'], canal: 'Follow on YouTube',
     trailer: 'Watch the trailer', precisa: 'Free. For Windows, with EDOPro installed.',
     modosTitulo: 'Nine modes. Pick one tonight.', modosTexto: 'Eight are right here. The ninth gets its own section.',
     modos: {
@@ -61,7 +61,7 @@ export const T = {
     medidorTitulo: 'Playing with real cards?', medidorTexto: 'The Ultimate Lifepoint Calculator keeps score for up to six duelists on one screen. It is a separate program and does not need EDOPro.',
     medidor: [['Type and hit Enter', 'Damage, healing, half your LP, undo and the full duel history.'], ['Everything a match needs', 'Timer, coin, die, and best of 1, 3 or 5.']],
     medidorAlt: 'Ultimate Lifepoint Calculator with four duelists, one of them at 900 life points', medidorBotao: 'See the calculator', medidorPasta: 'en/',
-    fimTitulo: 'The rift is open.', fimAntes: 'The rift opens on 01/01/2027.',
+    fimTitulo: 'The rift is open.', fimAntes: 'The rift opens on December 31, 2026.',
     rodape: 'Created by Lorde Restier.', aviso: 'Free, unofficial fan project, not affiliated with or endorsed by Konami or Project Ignis. Yu-Gi-Oh! and related names belong to their respective owners.',
     ia: 'The AI is a modified WindBot Ignite, under the AGPL-3.0 license. The source code comes with every version:', fonte: 'versions and source code', video: 'The video loads from YouTube when you click.',
   },
@@ -72,8 +72,8 @@ export const T = {
     pular: 'Pular para o conteúdo', idiomas: 'Idioma',
     menu: { modos: 'Modos', boss: 'BOSS Duel', online: 'Online', instalar: 'Instalar', medidor: 'Medidor de vida' },
     frase: 'Novos jeitos de duelar, por cima do EDOPro que você já tem.',
-    baixar: 'Baixar para Windows', tamanho: '171 MB, grátis',
-    data: 'Lançamento 01/01/2027', falta: ['Falta 1 dia', 'Faltam {n} dias'], canal: 'Seguir no YouTube',
+    baixar: 'Baixar para Windows', tamanho: '199 MB, grátis',
+    data: 'Lançamento 31/12/2026', falta: ['Falta 1 dia', 'Faltam {n} dias'], canal: 'Seguir no YouTube',
     trailer: 'Ver o trailer', precisa: 'Grátis. Para Windows, com o EDOPro instalado.',
     modosTitulo: 'Nove modos. Escolha o de hoje.', modosTexto: 'Oito estão aqui. O nono ganhou uma parte só dele.',
     modos: {
@@ -109,7 +109,7 @@ export const T = {
     medidorTitulo: 'Vai jogar com cartas de verdade?', medidorTexto: 'O Ultimate Lifepoint Calculator marca os pontos de vida de até seis duelistas na mesma tela. É um programa separado e não precisa do EDOPro.',
     medidor: [['Digite e aperte Enter', 'Dano, cura, metade dos PV, desfazer e o histórico do duelo inteiro.'], ['O que a partida pede', 'Cronômetro, moeda, dado e melhor de 1, 3 ou 5.']],
     medidorAlt: 'Ultimate Lifepoint Calculator com quatro duelistas, um deles com 900 pontos de vida', medidorBotao: 'Conhecer o medidor', medidorPasta: '',
-    fimTitulo: 'A fenda está aberta.', fimAntes: 'A fenda abre em 01/01/2027.',
+    fimTitulo: 'A fenda está aberta.', fimAntes: 'A fenda abre em 31/12/2026.',
     rodape: 'Criado por Lorde Restier.', aviso: 'Projeto de fã, gratuito e não oficial, sem ligação com a Konami nem com o Project Ignis. Yu-Gi-Oh! e os nomes relacionados pertencem aos seus donos.',
     ia: 'A IA é o WindBot Ignite modificado, com licença AGPL-3.0. O código-fonte vai junto em cada versão:', fonte: 'versões e código-fonte', video: 'O vídeo carrega do YouTube quando você clica.',
   },
@@ -120,8 +120,8 @@ export const T = {
     pular: 'Saltar al contenido', idiomas: 'Idioma',
     menu: { modos: 'Modos', boss: 'BOSS Duel', online: 'Online', instalar: 'Instalar', medidor: 'Calculadora de LP' },
     frase: 'Nuevas formas de duelo, sobre el EDOPro que ya tienes.',
-    baixar: 'Descargar para Windows', tamanho: '171 MB, gratis',
-    data: 'Lanzamiento 01/01/2027', falta: ['Falta 1 día', 'Faltan {n} días'], canal: 'Seguir en YouTube',
+    baixar: 'Descargar para Windows', tamanho: '199 MB, gratis',
+    data: 'Lanzamiento 31/12/2026', falta: ['Falta 1 día', 'Faltan {n} días'], canal: 'Seguir en YouTube',
     trailer: 'Ver el tráiler', precisa: 'Gratis. Para Windows, con EDOPro instalado.',
     modosTitulo: 'Nueve modos. Elige el de hoy.', modosTexto: 'Ocho están aquí. El noveno tiene su propia sección.',
     modos: {
@@ -157,7 +157,7 @@ export const T = {
     medidorTitulo: '¿Vas a jugar con cartas de verdad?', medidorTexto: 'Ultimate Lifepoint Calculator lleva los puntos de vida de hasta seis duelistas en una sola pantalla. Es un programa aparte y no necesita EDOPro.',
     medidor: [['Escribe y pulsa Enter', 'Daño, curación, mitad de los LP, deshacer y el historial de todo el duelo.'], ['Lo que pide la partida', 'Cronómetro, moneda, dado y al mejor de 1, 3 o 5.']],
     medidorAlt: 'Ultimate Lifepoint Calculator con cuatro duelistas, uno de ellos con 900 puntos de vida', medidorBotao: 'Ver la calculadora', medidorPasta: 'es/',
-    fimTitulo: 'La grieta está abierta.', fimAntes: 'La grieta se abre el 01/01/2027.',
+    fimTitulo: 'La grieta está abierta.', fimAntes: 'La grieta se abre el 31/12/2026.',
     rodape: 'Creado por Lorde Restier.', aviso: 'Proyecto de fans, gratuito y no oficial, sin relación con Konami ni con Project Ignis. Yu-Gi-Oh! y los nombres relacionados pertenecen a sus dueños.',
     ia: 'La IA es WindBot Ignite modificado, con licencia AGPL-3.0. El código fuente acompaña a cada versión:', fonte: 'versiones y código fuente', video: 'El video se carga desde YouTube al hacer clic.',
   },
