@@ -7,8 +7,8 @@
   function contar() {
     var resta = fim - Date.now();
     if (resta <= 0) { document.documentElement.classList.remove('antes'); $('[data-link]').forEach(function (a) { a.href = LINKS[a.dataset.link]; }); return; }
-    var dias = Math.ceil(resta / 864e5);
-    var t = dias === 1 ? window.FALTA[0] : window.FALTA[1].replace('{n}', dias);
+    var dias = Math.round((new Date(fim).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5); // pelo calendário de quem vê
+    var t = dias < 1 ? window.FALTA[2] : dias === 1 ? window.FALTA[0] : window.FALTA[1].replace('{n}', dias);
     $('[data-falta]').forEach(function (x) { x.textContent = t; });
     setTimeout(contar, Math.min(resta, 6e4));
   }

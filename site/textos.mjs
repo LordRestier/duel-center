@@ -25,7 +25,7 @@ export const T = {
     menu: { modos: 'Modes', boss: 'Boss Duel', online: 'Online', instalar: 'Install', medidor: 'LP Calculator' },
     frase: 'New ways to duel, on top of the EDOPro you already have.',
     baixar: 'Download for Windows', tamanho: '199 MB, free',
-    data: 'Launches December 31, 2026', falta: ['1 day to go', '{n} days to go'], canal: 'Follow on YouTube',
+    data: 'Launches December 31, 2026', falta: ['1 day to go', '{n} days to go', 'Today'], canal: 'Follow on YouTube',
     trailer: 'Watch the trailer', precisa: 'Free. For Windows, with EDOPro installed.',
     modosTitulo: 'Nine modes. Pick one tonight.', modosTexto: 'Eight are right here. The ninth gets its own section.',
     modos: {
@@ -73,7 +73,7 @@ export const T = {
     menu: { modos: 'Modos', boss: 'BOSS Duel', online: 'Online', instalar: 'Instalar', medidor: 'Medidor de vida' },
     frase: 'Novos jeitos de duelar, por cima do EDOPro que você já tem.',
     baixar: 'Baixar para Windows', tamanho: '199 MB, grátis',
-    data: 'Lançamento 31/12/2026', falta: ['Falta 1 dia', 'Faltam {n} dias'], canal: 'Seguir no YouTube',
+    data: 'Lançamento 31/12/2026', falta: ['Falta 1 dia', 'Faltam {n} dias', 'É hoje'], canal: 'Seguir no YouTube',
     trailer: 'Ver o trailer', precisa: 'Grátis. Para Windows, com o EDOPro instalado.',
     modosTitulo: 'Nove modos. Escolha o de hoje.', modosTexto: 'Oito estão aqui. O nono ganhou uma parte só dele.',
     modos: {
@@ -121,7 +121,7 @@ export const T = {
     menu: { modos: 'Modos', boss: 'BOSS Duel', online: 'Online', instalar: 'Instalar', medidor: 'Calculadora de LP' },
     frase: 'Nuevas formas de duelo, sobre el EDOPro que ya tienes.',
     baixar: 'Descargar para Windows', tamanho: '199 MB, gratis',
-    data: 'Lanzamiento 31/12/2026', falta: ['Falta 1 día', 'Faltan {n} días'], canal: 'Seguir en YouTube',
+    data: 'Lanzamiento 31/12/2026', falta: ['Falta 1 día', 'Faltan {n} días', 'Es hoy'], canal: 'Seguir en YouTube',
     trailer: 'Ver el tráiler', precisa: 'Gratis. Para Windows, con EDOPro instalado.',
     modosTitulo: 'Nueve modos. Elige el de hoy.', modosTexto: 'Ocho están aquí. El noveno tiene su propia sección.',
     modos: {
